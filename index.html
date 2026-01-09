@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-do List</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-100">
+    
+    <header class="mb-8 text-center">
+        <h1 class="text-4xl font-bold text-green-900">My To-do List</h1>
+    </header>
+
+    <main class="w-full max-w-2xl bg-white rounded-lg shadow-md p-6">
+        <section class="flex flex-col md:flex-row gap-2 mb-6">
+            <input type="text" id="inputTodo" maxlength="100" placeholder="Masukkan to-do..." class="flex-1 border p-2 rounded focus:outline-green-500">
+            <input type="date" id="dateTodo" class="border p-2 rounded focus:outline-green-500">
+            <button type="button" id="btnAdd" class="bg-green-900 text-white px-4 py-2 rounded hover:bg-teal-500 transition">Tambah</button>
+        </section>
+
+        <div class="flex flex-wrap justify-between items-center mb-4 gap-2">
+            <div class="relative inline-block text-left">Filter:
+                <select id="filterTodo" class="border p-2 rounded bg-white cursor-pointer focus:outline-green-500">
+                    <option value="all">Semua</option>
+                    <option value="uncompleted">Belum Selesai</option>
+                    <option value="completed">Selesai</option>
+                    <option value="alphabet">Abjad (A-Z)</option>
+                    <option value="date">Tanggal</option>
+                </select>
+            </div>
+            <button id="deleteAll" class="bg-red-500 text-white px-4 py-2 rounded hover:bg-red-700 transition">Hapus Semua</button>
+        </div>
+
+        <hr class="mb-4">
+
+        <ul id="todoList" class="space-y-3">
+            </ul>
+    </main>
+
+    <footer class="mt-auto pt-10 text-gray-500 text-sm">© 2026 fajarsgw - RevoU Project</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
